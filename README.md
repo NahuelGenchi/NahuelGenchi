@@ -5,7 +5,7 @@
 
 i'm a software engineer from buenos aires and the owner of [motherbyte](https://github.com/motherbyte), a software company. i started out building for the web, and these days i also take old games apart to see how they work, then make them do things they were never built for.
 
-[nahuelgenchi.com](https://nahuelgenchi.com) &nbsp;·&nbsp; [x](https://x.com/NahuelGenchi) &nbsp;·&nbsp; [linkedin](https://linkedin.com/in/nahuel-genchi)
+[nahuelgenchi.com](https://nahuelgenchi.com) &nbsp;·&nbsp; [linkedin](https://linkedin.com/in/nahuel-genchi)
 
 <br>
 

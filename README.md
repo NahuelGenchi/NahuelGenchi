@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="nahuel genchi. i make software and rebuild old games.">
+  <img src="assets/header-light.svg" alt="nahuel genchi.">
 </picture>
 
 i design software and direct the ai agents that write the code. my projects live at [motherbyte](https://github.com/motherbyte).

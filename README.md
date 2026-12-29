@@ -3,7 +3,7 @@
   <img src="assets/header-light.svg" alt="nahuel genchi. i make software and rebuild old games.">
 </picture>
 
-i'm nahuel, from buenos aires. i work in technical support, and i design software and direct the ai agents that write the code. my projects live at [motherbyte](https://github.com/motherbyte).
+i design software and direct the ai agents that write the code. my projects live at [motherbyte](https://github.com/motherbyte).
 
 [nahuelgenchi.com](https://nahuelgenchi.com) &nbsp;·&nbsp; [linkedin](https://linkedin.com/in/nahuel-genchi)
 
